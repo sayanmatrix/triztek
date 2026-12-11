@@ -1,0 +1,6 @@
+/* A centered heading and text with no box, wider than other section headers */
+
+.landing-text__header {
+	max-width: 98rem;
+	line-height: 1.75;
+}

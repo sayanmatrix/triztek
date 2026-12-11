@@ -1,6 +1,6 @@
 {
 	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
-	"landingPage": "/services/",
+	"landingPage": "/services/crystal-reports/",
 	"preferredVersions": {
 		"php": "8.3",
 		"wp": "latest"

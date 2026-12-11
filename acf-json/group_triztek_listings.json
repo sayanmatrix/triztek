@@ -1,0 +1,169 @@
+{
+    "key": "group_triztek_listings",
+    "title": "Listing Pages",
+    "fields": [
+        {
+            "key": "field_triztek_listing_services_tab",
+            "label": "Services page",
+            "name": "",
+            "type": "tab",
+            "placement": "top"
+        },
+        {
+            "key": "field_triztek_listing_services_tag",
+            "label": "Tag",
+            "name": "listing_services_tag",
+            "type": "text",
+            "instructions": "The small label above the heading.",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_services_heading",
+            "label": "Heading",
+            "name": "listing_services_heading",
+            "type": "text",
+            "instructions": "Leave empty to show \"Services\".",
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_services_red",
+            "label": "Words in red",
+            "name": "listing_services_red",
+            "type": "text",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_services_intro",
+            "label": "Intro",
+            "name": "listing_services_intro",
+            "type": "textarea",
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_triztek_listing_solutions_tab",
+            "label": "Solutions page",
+            "name": "",
+            "type": "tab",
+            "placement": "top"
+        },
+        {
+            "key": "field_triztek_listing_solutions_tag",
+            "label": "Tag",
+            "name": "listing_solutions_tag",
+            "type": "text",
+            "instructions": "The small label above the heading.",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_solutions_heading",
+            "label": "Heading",
+            "name": "listing_solutions_heading",
+            "type": "text",
+            "instructions": "Leave empty to show \"Solutions\".",
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_solutions_red",
+            "label": "Words in red",
+            "name": "listing_solutions_red",
+            "type": "text",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_solutions_intro",
+            "label": "Intro",
+            "name": "listing_solutions_intro",
+            "type": "textarea",
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_triztek_listing_industries_tab",
+            "label": "Industries page",
+            "name": "",
+            "type": "tab",
+            "placement": "top"
+        },
+        {
+            "key": "field_triztek_listing_industries_tag",
+            "label": "Tag",
+            "name": "listing_industries_tag",
+            "type": "text",
+            "instructions": "The small label above the heading.",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_industries_heading",
+            "label": "Heading",
+            "name": "listing_industries_heading",
+            "type": "text",
+            "instructions": "Leave empty to show \"Industries\".",
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_industries_red",
+            "label": "Words in red",
+            "name": "listing_industries_red",
+            "type": "text",
+            "wrapper": {
+                "width": "30",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_listing_industries_intro",
+            "label": "Intro",
+            "name": "listing_industries_intro",
+            "type": "textarea",
+            "rows": 3,
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "triztek-settings"
+            }
+        ]
+    ],
+    "menu_order": 60,
+    "active": true,
+    "description": "Banner text on /services/, /solutions/ and /industries/.",
+    "modified": 1796999076
+}

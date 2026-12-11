@@ -12,6 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 require get_theme_file_path( 'inc/enquiries.php' );
 require get_theme_file_path( 'inc/newsletter.php' );
 require get_theme_file_path( 'inc/cf7-enquiry-store.php' );
+require get_theme_file_path( 'inc/post-types.php' );
 
 /**
  * Turns on theme features and registers menu locations.
@@ -50,7 +51,7 @@ function triztek_asset_version( $file ) {
 function triztek_enqueue_assets() {
 	// Each stylesheet loads after the one before it.
 	$previous = array();
-	foreach ( array( 'tokens', 'main', 'header', 'hero', 'client-logos', 'stats', 'why-sap', 'what-we-do', 'why-us', 'industries', 'blog', 'testimonials', 'contact', 'contact-us-hero', 'contact-us-map', 'about-us-hero', 'about-us-statement', 'about-us-why-us', 'about-us-panel', 'blogs-hero', 'blogs-list', 'blogs-article', 'footer' ) as $name ) {
+	foreach ( array( 'tokens', 'main', 'header', 'hero', 'client-logos', 'stats', 'why-sap', 'what-we-do', 'why-us', 'industries', 'blog', 'testimonials', 'contact', 'contact-us-hero', 'contact-us-map', 'about-us-hero', 'about-us-statement', 'about-us-why-us', 'about-us-panel', 'blogs-hero', 'blogs-list', 'blogs-article', 'landing-hero', 'landing-overview', 'landing-text', 'landing-challenges', 'landing-panel', 'landing-cards', 'landing-archive', 'footer' ) as $name ) {
 		$file = "assets/css/{$name}.css";
 		wp_enqueue_style( "triztek-{$name}", get_theme_file_uri( $file ), $previous, triztek_asset_version( $file ) );
 		$previous = array( "triztek-{$name}" );
@@ -90,7 +91,7 @@ add_action( 'acf/init', 'triztek_add_settings_page' );
  */
 function triztek_disable_home_block_editor( $use_block_editor, $post ) {
 	$pages     = array( (int) get_option( 'page_on_front' ), (int) get_option( 'page_for_posts' ) );
-	$templates = array( 'page-templates/contact-us.php', 'page-templates/about-us.php' );
+	$templates = array( 'page-templates/contact-us.php', 'page-templates/about-us.php', 'page-templates/service-area.php' );
 
 	if ( in_array( $post->ID, $pages, true ) || in_array( get_page_template_slug( $post ), $templates, true ) ) {
 		return false;
