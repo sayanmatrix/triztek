@@ -1,0 +1,268 @@
+/* Why Choose SAP Business One section */
+
+.why-sap .section-header {
+	max-width: 53rem;
+}
+
+.why-sap ul {
+	padding: 0;
+	list-style: none;
+}
+
+/* Use cases heading */
+
+.why-sap__subheader {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	justify-content: space-between;
+	gap: var(--space-10) var(--space-30);
+	margin-top: var(--space-50);
+}
+
+.why-sap__eyebrow {
+	color: var(--color-red-dark);
+}
+
+.why-sap__subtitle {
+	margin-top: var(--space-10);
+	color: var(--color-title);
+	font-size: var(--text-3xl);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--leading-body);
+}
+
+/* Did You Know and the blue panel */
+
+.why-sap__fact,
+.why-sap__panel {
+	border-radius: clamp(var(--radius-lg), 2.6vw, var(--radius-2xl));
+}
+
+.why-sap__fact {
+	display: grid;
+	gap: var(--space-20);
+	align-items: center;
+	margin-top: clamp(1.875rem, 2.6vw, 3.125rem);
+	padding: clamp(1.25rem, 1.5625vw, 1.875rem);
+	border: 1px solid var(--color-border-blue);
+}
+
+.why-sap__fact img {
+	display: block;
+	width: 100%;
+}
+
+.why-sap__fact-title {
+	color: var(--color-red);
+	font-size: var(--text-4xl);
+}
+
+.why-sap__fact-text {
+	margin-top: var(--space-20);
+	color: var(--color-title);
+	font-size: var(--text-2xl);
+}
+
+.why-sap__figures {
+	display: flex;
+	flex-wrap: wrap;
+	gap: clamp(0.625rem, 1.0417vw, 1.25rem);
+	max-width: 34rem;
+	margin-top: var(--space-20);
+}
+
+.why-sap__figures li {
+	flex: 1 1 auto;
+	padding: var(--space-20) 0.375rem;
+	border: 1px solid var(--color-border-blue);
+	border-radius: var(--radius-lg);
+	background: rgb(187 209 239 / 16%);
+	color: var(--color-title);
+	font-size: var(--text-sm);
+	text-align: center;
+}
+
+.why-sap__figures strong {
+	display: block;
+	margin-bottom: var(--space-10);
+	font-size: var(--text-2xl);
+	font-weight: var(--font-weight-semibold);
+}
+
+.why-sap__panel {
+	margin-top: clamp(1.875rem, 2.1875vw, 2.625rem);
+	padding: clamp(2.5rem, 4.1667vw, 5rem) clamp(1.25rem, 4.1667vw, 5rem) clamp(2.5rem, 3.6458vw, 4.375rem);
+	background: url("../images/hero-background.png") 0 0 / 100% 222% no-repeat; /* The top 45% of the hero's background */
+	text-align: center;
+}
+
+.why-sap__examples {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--space-10) var(--space-20);
+}
+
+.why-sap__examples li {
+	display: flex;
+	align-items: center;
+	gap: var(--space-5);
+	min-height: 2rem;
+	padding: var(--space-5) var(--space-10);
+	border: 1px solid var(--color-border-blue);
+	border-radius: var(--radius-pill);
+	background: rgb(247 248 250 / 20%);
+	font-size: var(--text-sm);
+	text-align: left;
+}
+
+.why-sap__statement {
+	margin-top: var(--space-20);
+	color: var(--color-title);
+	font-size: var(--text-3xl);
+	font-weight: var(--font-weight-regular);
+	line-height: 1.39;
+}
+
+.why-sap__statement strong {
+	font-weight: var(--font-weight-semibold);
+}
+
+.why-sap__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-20);
+	margin-top: 2.5rem;
+}
+
+/* Phone number with a copy button */
+
+.phone-pill {
+	display: flex;
+	align-items: center;
+	gap: 0.9375rem;
+	padding: 0.375rem var(--space-20);
+	border: 1px solid var(--color-text);
+	border-radius: var(--radius-pill);
+	background: var(--color-navy);
+	color: var(--color-white);
+	font-size: var(--text-sm);
+}
+
+.phone-pill :focus-visible {
+	outline-color: var(--color-white);
+}
+
+.phone-pill__link {
+	display: flex;
+	align-items: center;
+	gap: var(--space-5);
+	font-weight: var(--font-weight-regular);
+	text-align: left;
+	text-decoration: none;
+}
+
+.phone-pill__link strong {
+	display: block;
+	font-size: var(--text-xl);
+	font-weight: var(--font-weight-semibold);
+	white-space: nowrap;
+}
+
+/* Hidden on phones, where tapping the number calls it */
+.phone-pill__copy {
+	display: none;
+	align-items: center;
+	gap: var(--space-5);
+	min-height: 2rem;
+	padding: 0 var(--space-14);
+	border: 1px solid #446588;
+	border-radius: var(--radius-pill);
+	background: rgb(247 248 250 / 20%);
+	color: inherit;
+	cursor: pointer;
+}
+
+@media (min-width: 640px) {
+	.phone-pill__copy {
+		display: flex;
+	}
+
+	.why-sap__figures li {
+		padding: var(--space-30) clamp(0.625rem, 1.0417vw, 1.25rem);
+		font-size: var(--text-lg);
+	}
+}
+
+/* Cards */
+
+.why-sap__cards {
+	display: grid;
+	gap: var(--space-30);
+	margin-top: clamp(1.875rem, 1.8229vw, 2.1875rem);
+}
+
+.why-sap__card {
+	padding: var(--space-30);
+	border: 1px solid var(--color-border-blue);
+	border-radius: var(--radius-md);
+}
+
+.why-sap__card img {
+	display: block;
+}
+
+.why-sap .card-title {
+	margin: var(--space-20) 0 var(--space-10);
+}
+
+.why-sap__point {
+	display: flex;
+	gap: var(--space-5);
+	margin-top: var(--space-20);
+	color: var(--color-red-dark);
+}
+
+.why-sap__point::before {
+	content: "";
+	flex: none;
+	width: 20px;
+	height: 20px;
+	background: url("../images/icon-tick.svg");
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.why-sap__card,
+	.why-sap__card img {
+		transition: var(--time-medium) var(--ease-out);
+		transition-property: box-shadow, scale;
+	}
+
+	.why-sap__card:hover {
+		box-shadow: var(--shadow-glow);
+	}
+
+	.why-sap__card:hover img {
+		scale: 1.08;
+	}
+}
+
+@media (min-width: 1024px) {
+	.why-sap__fact {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.why-sap__cards {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1440px) {
+	.why-sap__fact {
+		grid-template-columns: minmax(0, 991fr) minmax(0, 610fr);
+		padding-right: var(--space-50);
+	}
+}

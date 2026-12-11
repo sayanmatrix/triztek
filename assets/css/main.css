@@ -1,0 +1,353 @@
+/* Base styles and shared pieces. Mobile-first: larger layouts start at 640px, 1024px and 1440px. */
+
+/* Plus Jakarta Sans, weights 200 to 800. SIL Open Font License 1.1. */
+@font-face {
+	font-family: "Plus Jakarta Sans";
+	src: url("../fonts/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2");
+	font-weight: 200 800;
+	font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote) {
+	margin: 0;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+	color: var(--color-navy);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--leading-heading);
+	text-wrap: balance;
+}
+
+:where(p) {
+	text-wrap: pretty; /* Avoids a single word on the last line */
+}
+
+:where(p + p) {
+	margin-top: 1em;
+}
+
+body {
+	position: relative; /* Keeps the header below the WordPress admin bar */
+	margin: 0;
+	background: var(--color-white);
+	color: var(--color-text);
+	font: var(--font-weight-medium) var(--text-base) / var(--leading-body) var(--font-sans);
+}
+
+a {
+	color: inherit;
+}
+
+img,
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+}
+
+/* The header floats over the page, so content starts below it */
+.site-main {
+	padding-top: var(--header-height);
+}
+
+/* Centers content at the page width */
+.container {
+	width: min(100% - 2 * var(--gutter), var(--container));
+	margin-inline: auto;
+}
+
+/* Keyboard focus */
+
+:focus-visible {
+	outline: 3px solid var(--color-navy);
+	outline-offset: 3px;
+}
+
+/* Skip link: off-screen until a keyboard user tabs to it */
+
+.skip-link {
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	z-index: 100000; /* Above the WordPress admin bar */
+	padding: 0.75rem 1.25rem;
+	background: #fff;
+	color: #000;
+}
+
+.skip-link:not(:focus) {
+	transform: translateY(-200%);
+}
+
+/* Text for screen readers only. WordPress adds this class to some of its own output. */
+
+.screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* Red words in a heading */
+
+.highlight {
+	color: var(--color-red);
+}
+
+/* Space above and below a section */
+
+.section {
+	margin-block: var(--section-gap);
+}
+
+/* Tag, heading and intro at the top of a section */
+
+.section-header {
+	max-width: 62rem;
+	margin-inline: auto;
+	text-align: center;
+}
+
+.section-header--left {
+	margin-inline: 0;
+	text-align: left;
+}
+
+/* Puts a link or buttons to the right of a section header */
+.section-top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: end;
+	justify-content: space-between;
+	gap: var(--space-20) var(--space-50);
+}
+
+.section-top .section-header {
+	flex: 1 1 20rem;
+}
+
+.section-header h2 {
+	margin-top: var(--space-14);
+	font-size: var(--text-4xl);
+}
+
+.section-header h2 + * {
+	margin-top: var(--space-20);
+}
+
+/* Title of a card or list item */
+
+.card-title {
+	color: var(--color-title);
+	font-size: var(--text-2xl);
+	font-weight: var(--font-weight-bold);
+	line-height: var(--leading-body);
+}
+
+/* A link that makes its whole card clickable. The card needs "position: relative". */
+
+.card-link {
+	text-decoration: none;
+}
+
+.card-link::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1; /* Above the card's content, so parts that move on hover can't cover it and make the hover flicker */
+	border-radius: var(--radius-sm);
+}
+
+.card-link:hover {
+	text-decoration: underline;
+}
+
+.card-link:focus-visible {
+	outline: none;
+}
+
+.card-link:focus-visible::after {
+	outline: 3px solid var(--color-navy);
+	outline-offset: 3px;
+}
+
+/* Small tag above a heading */
+
+.tag {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.385rem 0.5rem;
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-pill);
+	background: var(--color-tag);
+	font-size: var(--text-sm);
+}
+
+@media (min-width: 640px) {
+	.tag {
+		gap: var(--space-10);
+		padding-inline: var(--space-10);
+	}
+}
+
+.tag::before {
+	content: "";
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--color-red);
+}
+
+/* Buttons: outlined by default */
+
+.button {
+	--fill: var(--color-red-dark); /* The color it turns on hover */
+
+	display: inline-flex;
+	position: relative;
+	align-items: center;
+	gap: var(--space-5);
+	min-height: 3rem;
+	padding: var(--space-5) var(--space-10) var(--space-5) var(--space-20);
+	border: 1px solid var(--color-text);
+	border-radius: var(--radius-pill);
+	color: var(--color-navy);
+	font-weight: var(--font-weight-semibold);
+	text-decoration: none;
+	isolation: isolate; /* Puts the hover color between the background and the text */
+}
+
+.button::after {
+	content: "";
+	flex: none;
+	width: 35px;
+	height: 35px;
+	background: url("../images/icon-arrow.svg") center / contain no-repeat;
+}
+
+/* The hover color: a circle that grows from the arrow until it fills the button */
+.button::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	border-radius: inherit;
+	background: var(--fill);
+	clip-path: circle(var(--fill-size, 0%) at calc(100% - 27.5px));
+}
+
+@media (hover: hover) {
+	.button:is(:hover, :focus-visible) {
+		--fill-size: 135%;
+
+		border-color: var(--fill);
+		color: var(--color-white);
+	}
+
+	.button:is(:hover, :focus-visible)::after {
+		translate: 4px 0;
+	}
+}
+
+.button--primary {
+	background: var(--color-navy);
+	color: var(--color-white);
+}
+
+.button--red {
+	--fill: var(--color-navy);
+
+	border-color: var(--color-red-dark);
+	background: var(--color-red-dark);
+	color: var(--color-white);
+}
+
+.button--red::after {
+	background-image: url("../images/icon-arrow-white.svg");
+}
+
+/* For dark backgrounds */
+.button--white {
+	border-color: var(--color-white);
+	color: var(--color-white);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	button,
+	.button,
+	.enquire-tab {
+		transition: background-color var(--time-fast), border-color var(--time-fast), color var(--time-fast), scale 0.1s;
+	}
+
+	:is(button, .button):active {
+		scale: 0.97;
+	}
+
+	.button::before,
+	.button::after {
+		transition: var(--time-medium) var(--ease-out);
+		transition-property: clip-path, translate;
+	}
+}
+
+/* Scroll effects. main.js adds the classes, so if it doesn't run, everything simply shows. */
+
+:root {
+	--rise: 16px; /* How far things move up as they fade in */
+}
+
+@media (min-width: 640px) {
+	:root {
+		--rise: 24px;
+	}
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+	/* Not scrolled to yet */
+	.is-waiting {
+		opacity: 0;
+	}
+
+	.is-revealed {
+		animation: fade-up var(--time-slow) var(--ease-out) var(--delay) backwards;
+	}
+
+	/* The red dot in a tag and the red icon tiles pop in */
+	.tag.is-revealed::before,
+	.is-revealed .why-us__icon {
+		animation: pop var(--time-slow) var(--ease-out) calc(var(--delay) + 0.2s) backwards;
+	}
+}
+
+@keyframes fade-up {
+	from {
+		opacity: 0;
+		translate: 0 var(--rise);
+	}
+}
+
+@keyframes pop {
+	from {
+		scale: 0;
+	}
+}

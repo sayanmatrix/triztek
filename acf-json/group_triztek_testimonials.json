@@ -1,0 +1,114 @@
+{
+    "key": "group_triztek_testimonials",
+    "title": "Testimonials",
+    "fields": [
+        {
+            "key": "field_triztek_testimonials_tag",
+            "label": "Tag",
+            "name": "testimonials_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_testimonials_heading",
+            "label": "Heading",
+            "name": "testimonials_heading",
+            "type": "text",
+            "instructions": "Leave empty to hide the whole section."
+        },
+        {
+            "key": "field_triztek_testimonials_intro",
+            "label": "Intro",
+            "name": "testimonials_intro",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_testimonials_items",
+            "label": "Testimonials",
+            "name": "testimonials_items",
+            "type": "repeater",
+            "instructions": "The arrows appear when there are two or more. Drag to reorder.",
+            "layout": "block",
+            "collapsed": "field_triztek_testimonial_title",
+            "button_label": "Add testimonial",
+            "sub_fields": [
+                {
+                    "key": "field_triztek_testimonial_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "instructions": "For example, the client's company and the product they use.",
+                    "required": 1
+                },
+                {
+                    "key": "field_triztek_testimonial_quote",
+                    "label": "Quote",
+                    "name": "quote",
+                    "type": "wysiwyg",
+                    "required": 1,
+                    "tabs": "visual",
+                    "toolbar": "basic",
+                    "media_upload": 0
+                },
+                {
+                    "key": "field_triztek_testimonial_name",
+                    "label": "Name",
+                    "name": "name",
+                    "type": "text",
+                    "required": 1,
+                    "wrapper": { "width": "50", "class": "", "id": "" }
+                },
+                {
+                    "key": "field_triztek_testimonial_role",
+                    "label": "Job title",
+                    "name": "role",
+                    "type": "text",
+                    "wrapper": { "width": "50", "class": "", "id": "" }
+                },
+                {
+                    "key": "field_triztek_testimonial_photo",
+                    "label": "Photo",
+                    "name": "photo",
+                    "type": "image",
+                    "instructions": "Best at 1680 x 884 pixels. Describe the picture in its Alt Text, for people who use screen readers.",
+                    "wrapper": { "width": "50", "class": "", "id": "" },
+                    "return_format": "id",
+                    "preview_size": "medium"
+                },
+                {
+                    "key": "field_triztek_testimonial_video",
+                    "label": "Video",
+                    "name": "video",
+                    "type": "file",
+                    "instructions": "Optional. An MP4 file to show instead of the photo. The photo then shows until someone presses play.",
+                    "wrapper": { "width": "50", "class": "", "id": "" },
+                    "return_format": "url",
+                    "mime_types": "mp4,webm"
+                }
+            ]
+        },
+        {
+            "key": "field_triztek_testimonials_button",
+            "label": "Button",
+            "name": "testimonials_button",
+            "type": "link",
+            "instructions": "Shown below the testimonials.",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 60,
+    "active": true,
+    "modified": 1796926847
+}

@@ -1,0 +1,13 @@
+/* Contact Us page: Google map, from edge to edge, just above the footer */
+
+.contact-us-map {
+	height: clamp(18.75rem, 39.0625vw, 46.875rem); /* 300 to 750px */
+	background: var(--color-gray); /* Shows while the map loads */
+}
+
+.contact-us-map iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}

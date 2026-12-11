@@ -1,0 +1,57 @@
+{
+    "key": "group_triztek_enquiry_form",
+    "title": "Enquiry form",
+    "fields": [
+        {
+            "key": "field_triztek_enquiry_form_email",
+            "label": "Send enquiries to",
+            "name": "enquiry_email",
+            "type": "email",
+            "instructions": "Every enquiry is also saved under Enquiries, in the menu on the left."
+        },
+        {
+            "key": "field_triztek_enquiry_form_industries",
+            "label": "Industries to choose from",
+            "name": "enquiry_industries",
+            "type": "textarea",
+            "instructions": "One per line.",
+            "rows": 9
+        },
+        {
+            "key": "field_triztek_enquiry_form_consent",
+            "label": "Privacy checkbox",
+            "name": "enquiry_consent",
+            "type": "text",
+            "instructions": "Leave empty to remove the checkbox."
+        },
+        {
+            "key": "field_triztek_enquiry_form_button",
+            "label": "Button",
+            "name": "enquiry_button",
+            "type": "text",
+            "required": 1
+        },
+        {
+            "key": "field_triztek_enquiry_form_thanks",
+            "label": "Thank-you message",
+            "name": "enquiry_thanks",
+            "type": "textarea",
+            "instructions": "Shown after someone sends the form.",
+            "required": 1,
+            "rows": 2,
+            "new_lines": "wpautop"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "triztek-settings"
+            }
+        ]
+    ],
+    "menu_order": 2,
+    "active": false,
+    "modified": 1796982000
+}

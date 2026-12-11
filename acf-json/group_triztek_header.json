@@ -1,0 +1,59 @@
+{
+    "key": "group_triztek_header",
+    "title": "Header",
+    "fields": [
+        {
+            "key": "field_triztek_logo",
+            "label": "Logo",
+            "name": "logo",
+            "type": "image",
+            "return_format": "id",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_triztek_phone",
+            "label": "Phone number",
+            "name": "phone",
+            "type": "text",
+            "instructions": "Start with the country code, such as +91.",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_whatsapp",
+            "label": "WhatsApp number",
+            "name": "whatsapp",
+            "type": "text",
+            "instructions": "Start with the country code, such as +91.",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_partner_badge",
+            "label": "Partner badge",
+            "name": "partner_badge",
+            "type": "image",
+            "instructions": "Leave empty to show the SAP Partner badge.",
+            "return_format": "id",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_triztek_enquire_link",
+            "label": "Enquire Now tab",
+            "name": "enquire_link",
+            "type": "link",
+            "instructions": "The red tab at the edge of every page. Leave empty to hide it.",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "triztek-settings"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "active": true,
+    "modified": 1796895000
+}

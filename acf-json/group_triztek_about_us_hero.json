@@ -1,0 +1,50 @@
+{
+    "key": "group_triztek_about_us_hero",
+    "title": "Hero",
+    "fields": [
+        {
+            "key": "field_triztek_about_us_hero_tag",
+            "label": "Tag",
+            "name": "about_us_hero_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_about_us_hero_heading",
+            "label": "Heading",
+            "name": "about_us_hero_heading",
+            "type": "text",
+            "instructions": "The company figures below it are edited under Site Settings.",
+            "required": 1
+        },
+        {
+            "key": "field_triztek_about_us_hero_intro",
+            "label": "Intro",
+            "name": "about_us_hero_intro",
+            "type": "textarea",
+            "rows": 4
+        },
+        {
+            "key": "field_triztek_about_us_hero_image",
+            "label": "Image",
+            "name": "about_us_hero_image",
+            "type": "image",
+            "instructions": "Describe the picture in the image's Alt Text, for people who use screen readers.",
+            "return_format": "id",
+            "preview_size": "medium"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/about-us.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "hide_on_screen": ["the_content"],
+    "active": true,
+    "modified": 1796987738
+}

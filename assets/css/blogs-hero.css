@@ -1,0 +1,42 @@
+/* Blogs page: heading */
+
+/* The tint at the top of the Blogs page and of articles. It starts behind the header, and fades to white behind the first row of cards. */
+.blog .site-main,
+.single-post .site-main {
+	--tint-height: clamp(40rem, 51.98vw, 62.375rem); /* 640 to 998px */
+
+	background:
+		linear-gradient(transparent 90%, var(--color-white)) 0 0 / 100% var(--tint-height) no-repeat,
+		url("../images/hero-background.png") 0 0 / 100% var(--tint-height) no-repeat; /* The same tint as the Home page's hero */
+}
+
+.blogs-hero {
+	padding-top: clamp(1.25rem, 3.8vw, 4.5625rem); /* 20 to 73px */
+	text-align: center;
+}
+
+.blogs-hero .tag {
+	font-weight: var(--font-weight-semibold);
+	text-wrap: balance; /* Two even lines on phones */
+}
+
+/* The heading and intro shrink with the screen, so they keep their shape */
+.blogs-hero__title,
+.blogs-hero__intro {
+	max-width: clamp(36rem, 42.6563vw, 51.1875rem); /* 819px at 1920px */
+	margin-inline: auto;
+}
+
+.blogs-hero__title {
+	margin-top: var(--space-14);
+	font-size: var(--text-5xl);
+	line-height: var(--leading-tight);
+	text-wrap: wrap; /* Breaks in the same place as in Figma */
+}
+
+.blogs-hero__intro {
+	margin-top: var(--space-30);
+	font-weight: var(--font-weight-bold);
+	letter-spacing: var(--tracking-wide);
+	line-height: 1.75;
+}

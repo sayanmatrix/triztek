@@ -1,0 +1,61 @@
+/* Stats band */
+
+.stats {
+	padding-block: clamp(2.5rem, 2.7083vw, 3.25rem);
+	background: var(--gradient-stats);
+	color: var(--color-white);
+	text-align: center;
+}
+
+.stats__list {
+	--container: 95.625rem; /* 1530px: narrower than the rest of the page */
+
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--space-30) var(--space-20);
+	padding: 0;
+	list-style: none;
+}
+
+/* Centers the last stat on phones when there's an odd number of them */
+.stats__list li:last-child:nth-child(odd) {
+	grid-column: 1 / -1;
+}
+
+.stats__number {
+	font-size: clamp(2.25rem, 2.027rem + 0.915vw, 3.125rem); /* 36 to 50px */
+}
+
+/* The digits while they count up. main.js sets their width, so the + stays still. */
+.stats__count {
+	display: inline-flex;
+	justify-content: end;
+	font-variant-numeric: tabular-nums; /* Every digit is the same width, so they don't shake */
+}
+
+.stats__label {
+	margin-top: 0.25rem;
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--leading-tight);
+}
+
+.stats__description {
+	max-width: 11.8125rem;
+	margin: var(--space-10) auto 0;
+	font-size: var(--text-sm);
+	font-weight: var(--font-weight-regular);
+	line-height: 1.57;
+}
+
+@media (min-width: 640px) {
+	.stats__label {
+		font-size: var(--text-xl);
+	}
+}
+
+@media (min-width: 1024px) {
+	.stats__list {
+		display: flex;
+		justify-content: space-between;
+	}
+}

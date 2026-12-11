@@ -1,0 +1,67 @@
+{
+    "key": "group_triztek_enquiry",
+    "title": "Details",
+    "fields": [
+        {
+            "key": "field_triztek_enquiry_first_name",
+            "label": "First name",
+            "name": "first_name",
+            "type": "text",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_enquiry_company",
+            "label": "Company name",
+            "name": "company",
+            "type": "text",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_enquiry_email",
+            "label": "Business email",
+            "name": "email",
+            "type": "email",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_enquiry_phone",
+            "label": "Mobile number",
+            "name": "phone",
+            "type": "text",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_enquiry_industry",
+            "label": "Industry",
+            "name": "industry",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_enquiry_message",
+            "label": "Message",
+            "name": "message",
+            "type": "textarea",
+            "rows": 8
+        },
+        {
+            "key": "field_triztek_enquiry_emailed",
+            "label": "Email",
+            "name": "emailed",
+            "type": "true_false",
+            "instructions": "Ticked if the website sent you an email about this enquiry.",
+            "message": "Emailed"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "triztek_enquiry"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "active": true,
+    "modified": 1796895000
+}

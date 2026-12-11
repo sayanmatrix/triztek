@@ -1,0 +1,95 @@
+/*
+ * Design tokens from Figma: colors, typography and spacing.
+ *
+ * The designs are 1920px wide. Values that use clamp() match Figma at that
+ * width and shrink smoothly to their smallest size on a 390px phone.
+ */
+
+:root {
+	/* Brand colors */
+	--color-navy: #022850; /* Headings, menu, main buttons, footer */
+	--color-red: #f5081d; /* Highlighted words, icons, accents */
+	--color-red-dark: #e3091b; /* Small red text and red buttons, where --color-red misses the 4.5:1 contrast standard */
+
+	/* Text colors */
+	--color-text: #475569; /* Body text */
+	--color-title: #04043f; /* Card titles */
+	--color-field: #616471; /* Form field text */
+
+	/* Background colors */
+	--color-white: #ffffff;
+	--color-gray: #f5f6f8; /* Gray sections */
+	--color-tag: #f7f8fa; /* Small tags above headings */
+	--color-sky: #c6e1ff; /* Hero tint, soft glows */
+
+	/* Border and icon colors */
+	--color-border: #dddddd; /* Tags, form fields */
+	--color-border-card: #e2e8f0; /* White cards */
+	--color-border-blue: #bbd1ef; /* Blue-outlined cards */
+	--color-border-dark: #455a5f; /* Lines on navy */
+	--color-icon: #94a3b8; /* Form icons */
+
+	/* Gradients */
+	--gradient-stats: linear-gradient(89deg, #d61a2a, #012f5b);
+	--gradient-testimonial: linear-gradient(90deg, #255ea6, #07101d);
+
+	/* Font */
+	--font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+	--font-weight-regular: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+
+	/* Font sizes */
+	--text-sm: 0.875rem; /* 14px: tags, dates, small print */
+	--text-base: 1rem; /* 16px: body text, menu, buttons */
+	--text-lg: 1.125rem; /* 18px: large labels */
+	--text-xl: clamp(1.125rem, 1.0613rem + 0.2614vw, 1.375rem); /* 18 to 22px: footer headings, stat labels */
+	--text-2xl: clamp(1.25rem, 1.1863rem + 0.2614vw, 1.5rem); /* 20 to 24px: card titles */
+	--text-3xl: clamp(1.5rem, 1.3088rem + 0.7843vw, 2.25rem); /* 24 to 36px: sub-headings */
+	--text-4xl: clamp(1.875rem, 1.5882rem + 1.1765vw, 3rem); /* 30 to 48px: section headings */
+	--text-5xl: clamp(2.25rem, 1.9314rem + 1.3072vw, 3.5rem); /* 36 to 56px: hero title */
+
+	/* Line heights */
+	--leading-tight: 1.1; /* Hero title, sub-headings */
+	--leading-body: 1.26; /* Most text (Figma's "auto" for this font) */
+	--leading-heading: 1.35; /* Section headings */
+	--leading-relaxed: 1.5; /* Card descriptions */
+
+	/* Letter spacing */
+	--tracking-wide: 0.03em; /* Hero intro, footer */
+
+	/* Spacing, named after the Figma size in px */
+	--space-5: 0.3125rem;
+	--space-10: 0.625rem;
+	--space-14: 0.875rem;
+	--space-20: 1.25rem;
+	--space-30: 1.875rem;
+	--space-50: 3.125rem;
+
+	/* Page layout */
+	--container: 107.5rem; /* 1720px: the widest the content gets */
+	--gutter: clamp(1.25rem, 5.21vw, 6.25rem); /* 20 to 100px: left and right page margins */
+	--section-gap: clamp(3.75rem, 3.1127rem + 2.6144vw, 6.25rem); /* 60 to 100px: space between sections */
+	--header-height: clamp(5rem, 6.25vw, 7.5rem); /* 80 to 120px */
+
+	/* Corners */
+	--radius-sm: 10px; /* Photos, icon tiles */
+	--radius-md: 16px; /* Cards, form fields */
+	--radius-lg: 24px; /* Large cards */
+	--radius-xl: 40px; /* Testimonial panel */
+	--radius-2xl: 50px; /* Large panels */
+	--radius-pill: 100px; /* Buttons, tags */
+
+	/* Shadows */
+	--shadow-card: 0 6px 16px -4px rgb(15 23 42 / 5%);
+	--shadow-card-hover: 0 16px 32px -8px rgb(15 23 42 / 15%);
+	--shadow-glow: 0 0 25px var(--color-sky);
+	--shadow-glow-lg: 0 0 55px rgb(196 223 255 / 80%);
+
+	/* Animation */
+	--time-fast: 0.2s; /* Color changes and menus */
+	--time-medium: 0.4s; /* Hover effects */
+	--time-slow: 0.7s; /* Scroll effects */
+	--ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* Starts fast, then settles gently */
+}

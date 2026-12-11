@@ -1,0 +1,19 @@
+/* About Us page: small changes to the Why Choose Us section, which it shares with the Home page */
+
+.page-template-about-us .why-us__list {
+	row-gap: clamp(2.5rem, 3.125vw, 3.75rem); /* 40 to 60px */
+}
+
+@media (min-width: 1440px) {
+	.page-template-about-us .why-us {
+		align-items: start;
+	}
+
+	.page-template-about-us .why-us .section-header {
+		margin-top: 1.4375rem;
+	}
+
+	.page-template-about-us .why-us__list {
+		padding-bottom: var(--space-30);
+	}
+}

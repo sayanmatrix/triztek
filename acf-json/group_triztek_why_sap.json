@@ -1,0 +1,259 @@
+{
+    "key": "group_triztek_why_sap",
+    "title": "Why Choose SAP",
+    "fields": [
+        {
+            "key": "field_triztek_why_sap_tab_heading",
+            "label": "Heading",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_why_sap_tag",
+            "label": "Tag",
+            "name": "why_sap_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_why_sap_heading",
+            "label": "Heading",
+            "name": "why_sap_heading",
+            "type": "text",
+            "instructions": "Leave empty to hide the whole section."
+        },
+        {
+            "key": "field_triztek_why_sap_heading_red",
+            "label": "Words in red",
+            "name": "why_sap_heading_red",
+            "type": "text",
+            "instructions": "The part of the heading to show in red. Type it exactly as it appears above."
+        },
+        {
+            "key": "field_triztek_why_sap_intro",
+            "label": "Intro",
+            "name": "why_sap_intro",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_why_sap_eyebrow",
+            "label": "Label above the second heading",
+            "name": "why_sap_eyebrow",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_why_sap_subheading",
+            "label": "Second heading",
+            "name": "why_sap_subheading",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_why_sap_note",
+            "label": "Note beside the second heading",
+            "name": "why_sap_note",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_why_sap_tab_fact",
+            "label": "Did You Know",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_why_sap_fact_image",
+            "label": "Image",
+            "name": "why_sap_fact_image",
+            "type": "image",
+            "instructions": "Describe the picture in the image's Alt Text, for people who use screen readers.",
+            "return_format": "id",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_triztek_why_sap_fact_heading",
+            "label": "Heading",
+            "name": "why_sap_fact_heading",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_why_sap_fact_text",
+            "label": "Text",
+            "name": "why_sap_fact_text",
+            "type": "wysiwyg",
+            "instructions": "Leave empty to hide this panel.",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_why_sap_fact_text_red",
+            "label": "Words in red",
+            "name": "why_sap_fact_text_red",
+            "type": "text",
+            "instructions": "The part of the text to show in red. Type it exactly as it appears above."
+        },
+        {
+            "key": "field_triztek_why_sap_figures",
+            "label": "Figures",
+            "name": "why_sap_figures",
+            "type": "repeater",
+            "layout": "table",
+            "max": 3,
+            "button_label": "Add figure",
+            "sub_fields": [
+                {
+                    "key": "field_triztek_why_sap_figure_number",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text",
+                    "required": 1
+                },
+                {
+                    "key": "field_triztek_why_sap_figure_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "required": 1
+                }
+            ]
+        },
+        {
+            "key": "field_triztek_why_sap_tab_panel",
+            "label": "Blue panel",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_why_sap_examples",
+            "label": "Examples",
+            "name": "why_sap_examples",
+            "type": "repeater",
+            "instructions": "The small labels at the top of the panel.",
+            "layout": "table",
+            "button_label": "Add example",
+            "sub_fields": [
+                {
+                    "key": "field_triztek_why_sap_example_icon",
+                    "label": "Icon",
+                    "name": "icon",
+                    "type": "select",
+                    "required": 1,
+                    "wrapper": { "width": "25", "class": "", "id": "" },
+                    "choices": {
+                        "gear": "Gear",
+                        "hospital": "Hospital",
+                        "recycle": "Recycling"
+                    },
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_triztek_why_sap_example_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text",
+                    "required": 1
+                }
+            ]
+        },
+        {
+            "key": "field_triztek_why_sap_statement",
+            "label": "Text",
+            "name": "why_sap_statement",
+            "type": "wysiwyg",
+            "instructions": "Leave empty to hide this panel.",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_why_sap_statement_red",
+            "label": "Words in red",
+            "name": "why_sap_statement_red",
+            "type": "text",
+            "instructions": "The part of the text to show in red. Type it exactly as it appears above."
+        },
+        {
+            "key": "field_triztek_why_sap_phone_label",
+            "label": "Text above the phone number",
+            "name": "why_sap_phone_label",
+            "type": "text",
+            "instructions": "The number itself is under Site Settings.",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_why_sap_button",
+            "label": "Button",
+            "name": "why_sap_button",
+            "type": "link",
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array"
+        },
+        {
+            "key": "field_triztek_why_sap_tab_cards",
+            "label": "Cards",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_why_sap_cards",
+            "label": "Cards",
+            "name": "why_sap_cards",
+            "type": "repeater",
+            "layout": "block",
+            "collapsed": "field_triztek_why_sap_card_title",
+            "button_label": "Add card",
+            "sub_fields": [
+                {
+                    "key": "field_triztek_why_sap_card_icon",
+                    "label": "Icon",
+                    "name": "icon",
+                    "type": "select",
+                    "required": 1,
+                    "wrapper": { "width": "25", "class": "", "id": "" },
+                    "choices": {
+                        "structure": "Organization chart",
+                        "factory": "Factory",
+                        "link": "Chain link"
+                    },
+                    "return_format": "value"
+                },
+                {
+                    "key": "field_triztek_why_sap_card_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text",
+                    "required": 1,
+                    "wrapper": { "width": "75", "class": "", "id": "" }
+                },
+                {
+                    "key": "field_triztek_why_sap_card_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "textarea",
+                    "rows": 3
+                },
+                {
+                    "key": "field_triztek_why_sap_card_point",
+                    "label": "Key point",
+                    "name": "point",
+                    "type": "text",
+                    "instructions": "The red line with a tick."
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "active": true,
+    "modified": 1796895000
+}

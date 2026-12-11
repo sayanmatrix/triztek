@@ -1,0 +1,52 @@
+{
+    "key": "group_triztek_stats",
+    "title": "Stats band",
+    "fields": [
+        {
+            "key": "field_triztek_stats",
+            "label": "Stats",
+            "name": "stats",
+            "type": "repeater",
+            "instructions": "Up to four figures. Drag to reorder.",
+            "layout": "table",
+            "max": 4,
+            "button_label": "Add stat",
+            "sub_fields": [
+                {
+                    "key": "field_triztek_stat_number",
+                    "label": "Number",
+                    "name": "number",
+                    "type": "text",
+                    "required": 1,
+                    "wrapper": { "width": "15", "class": "", "id": "" }
+                },
+                {
+                    "key": "field_triztek_stat_label",
+                    "label": "Label",
+                    "name": "label",
+                    "type": "text",
+                    "required": 1,
+                    "wrapper": { "width": "30", "class": "", "id": "" }
+                },
+                {
+                    "key": "field_triztek_stat_description",
+                    "label": "Description",
+                    "name": "description",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "triztek-settings"
+            }
+        ]
+    ],
+    "menu_order": 1,
+    "active": true,
+    "modified": 1796895000
+}

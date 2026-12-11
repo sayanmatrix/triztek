@@ -1,0 +1,25 @@
+{
+    "key": "group_triztek_contact_us_map",
+    "title": "Map",
+    "fields": [
+        {
+            "key": "field_triztek_contact_us_map_location",
+            "label": "Map location",
+            "name": "contact_us_map_location",
+            "type": "text",
+            "instructions": "An address or place name, typed as you would search for it on Google Maps. Leave empty to hide the map."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/contact-us.php"
+            }
+        ]
+    ],
+    "menu_order": 10,
+    "active": true,
+    "modified": 1796969105
+}

@@ -1,0 +1,88 @@
+/* Industries section */
+
+.industries {
+	padding-block: var(--space-50);
+	background: var(--color-gray);
+}
+
+.industries__list {
+	display: grid;
+	gap: 1.5rem clamp(1rem, 2.6vw, var(--space-50));
+	margin-top: var(--space-50);
+	padding: 0;
+	list-style: none;
+}
+
+.industry-card {
+	position: relative;
+	padding: 0.9375rem 0.9375rem 1.5rem;
+	border: 1px solid var(--color-border-card);
+	border-radius: var(--radius-lg);
+	background: var(--color-white);
+	box-shadow: var(--shadow-card);
+}
+
+.industry-card__photo {
+	overflow: hidden; /* Keeps the photo inside its corners as it zooms in */
+	border-radius: var(--radius-md);
+}
+
+.industry-card img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 360 / 224;
+	object-fit: cover;
+}
+
+.industry-card__text {
+	padding-inline: 0.5rem;
+	line-height: var(--leading-relaxed);
+}
+
+.industry-card .card-title {
+	margin: clamp(1.25rem, 1.46vw, 1.75rem) 0 0.5625rem;
+	color: var(--color-red);
+	font-size: var(--text-xl);
+	line-height: var(--leading-heading);
+}
+
+.industry-card .card-link::after {
+	border-radius: var(--radius-lg);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.industry-card,
+	.industry-card img {
+		transition: var(--time-medium) var(--ease-out);
+		transition-property: box-shadow, scale, translate;
+	}
+
+	.industry-card:is(:hover, :has(:focus-visible)) {
+		box-shadow: var(--shadow-card-hover);
+	}
+
+	.industry-card:is(:hover, :has(:focus-visible)) img {
+		scale: 1.05;
+	}
+
+	/* Cards that are links also lift. The link reaches below the card, so the pointer doesn't slip off its edge. */
+	.industry-card:has(.card-link:is(:hover, :focus-visible)) {
+		translate: 0 -6px;
+	}
+
+	.industry-card .card-link:hover::after {
+		bottom: -6px;
+	}
+}
+
+@media (min-width: 640px) {
+	.industries__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1024px) {
+	.industries__list {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}

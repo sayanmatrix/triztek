@@ -1,0 +1,61 @@
+/* Home page hero */
+
+.hero {
+	margin-top: calc(-1 * var(--header-height)); /* Starts at the top of the page, behind the header */
+	padding-block: calc(var(--header-height) + 0.875rem) clamp(2.5rem, 3.75vw, 4.5rem);
+	background: url("../images/hero-background.png") 0 0 / 100% 100% no-repeat;
+}
+
+.hero__main {
+	display: grid;
+	gap: var(--space-50);
+	align-items: center;
+}
+
+.hero__text {
+	max-width: 36rem;
+	padding-top: var(--space-20);
+}
+
+.hero__title {
+	margin-top: var(--space-14);
+	font-size: var(--text-5xl);
+	line-height: var(--leading-tight);
+}
+
+.hero__intro {
+	margin-top: var(--space-30);
+	letter-spacing: var(--tracking-wide);
+	line-height: 1.75;
+}
+
+.hero__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-20);
+	margin-top: 2.8125rem;
+}
+
+.hero__diagram {
+	justify-self: center;
+	display: block;
+	width: min(100%, 47.25rem);
+}
+
+@media (min-width: 1024px) {
+	.hero {
+		background:
+			url("../images/hero-network.svg") 0 0 / 100% auto no-repeat,
+			url("../images/hero-background.png") 0 0 / 100% 100% no-repeat;
+	}
+
+	.hero__main {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+	}
+
+	.hero__diagram {
+		justify-self: end;
+		width: min(100% - var(--gutter), 47.25rem);
+		margin-right: var(--gutter);
+	}
+}

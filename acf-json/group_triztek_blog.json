@@ -1,0 +1,48 @@
+{
+    "key": "group_triztek_blog",
+    "title": "Blog",
+    "fields": [
+        {
+            "key": "field_triztek_blog_tag",
+            "label": "Tag",
+            "name": "blog_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_blog_heading",
+            "label": "Heading",
+            "name": "blog_heading",
+            "type": "text",
+            "instructions": "The section shows your three newest posts. Leave the heading empty to hide the whole section."
+        },
+        {
+            "key": "field_triztek_blog_intro",
+            "label": "Intro",
+            "name": "blog_intro",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_blog_link",
+            "label": "Link to all articles",
+            "name": "blog_link",
+            "type": "link",
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 50,
+    "active": true,
+    "modified": 1796926847
+}

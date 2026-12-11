@@ -1,0 +1,64 @@
+{
+    "key": "group_triztek_contact_us_hero",
+    "title": "Hero",
+    "fields": [
+        {
+            "key": "field_triztek_contact_us_hero_tag",
+            "label": "Tag",
+            "name": "contact_us_hero_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_contact_us_hero_heading",
+            "label": "Heading",
+            "name": "contact_us_hero_heading",
+            "type": "text",
+            "instructions": "The form beside it is edited under Site Settings.",
+            "required": 1
+        },
+        {
+            "key": "field_triztek_contact_us_hero_intro",
+            "label": "Intro",
+            "name": "contact_us_hero_intro",
+            "type": "textarea",
+            "rows": 3
+        },
+        {
+            "key": "field_triztek_contact_us_hero_address",
+            "label": "Address",
+            "name": "contact_us_hero_address",
+            "type": "textarea",
+            "instructions": "Anything left empty here is hidden. The footer's address, phone number and email are separate, under Site Settings.",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_triztek_contact_us_hero_phone",
+            "label": "Phone number",
+            "name": "contact_us_hero_phone",
+            "type": "text",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_contact_us_hero_email",
+            "label": "Email address",
+            "name": "contact_us_hero_email",
+            "type": "email",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/contact-us.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "hide_on_screen": ["the_content"],
+    "active": true,
+    "modified": 1796969105
+}

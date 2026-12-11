@@ -1,0 +1,147 @@
+{
+    "key": "group_triztek_footer",
+    "title": "Footer",
+    "fields": [
+        {
+            "key": "field_triztek_footer_tab_top",
+            "label": "Top",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_footer_logo",
+            "label": "Logo",
+            "name": "footer_logo",
+            "type": "image",
+            "instructions": "Leave empty to use the white Triz Tech logo.",
+            "return_format": "id",
+            "preview_size": "medium"
+        },
+        {
+            "key": "field_triztek_footer_title",
+            "label": "Title",
+            "name": "footer_title",
+            "type": "text"
+        },
+        {
+            "key": "field_triztek_footer_button",
+            "label": "Button",
+            "name": "footer_button",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_triztek_footer_tab_contact",
+            "label": "Contact details",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_footer_address",
+            "label": "Address",
+            "name": "footer_address",
+            "type": "textarea",
+            "instructions": "Anything left empty here is hidden.",
+            "rows": 3,
+            "new_lines": "br"
+        },
+        {
+            "key": "field_triztek_footer_phone",
+            "label": "Phone number",
+            "name": "footer_phone",
+            "type": "text",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_footer_email",
+            "label": "Email address",
+            "name": "footer_email",
+            "type": "email",
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_triztek_footer_tab_newsletter",
+            "label": "Newsletter",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_newsletter_heading",
+            "label": "Heading",
+            "name": "newsletter_heading",
+            "type": "text",
+            "instructions": "Leave empty to hide the newsletter form. People who sign up are listed under Subscribers, in the menu on the left."
+        },
+        {
+            "key": "field_triztek_newsletter_text",
+            "label": "Text",
+            "name": "newsletter_text",
+            "type": "textarea",
+            "rows": 2
+        },
+        {
+            "key": "field_triztek_newsletter_thanks",
+            "label": "Thank-you message",
+            "name": "newsletter_thanks",
+            "type": "text",
+            "instructions": "Shown after someone subscribes.",
+            "required": 1
+        },
+        {
+            "key": "field_triztek_footer_tab_social",
+            "label": "Social media",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_social_facebook",
+            "label": "Facebook",
+            "name": "social_facebook",
+            "type": "url",
+            "instructions": "Icons without a link are hidden. The WhatsApp icon uses the number in the Header settings."
+        },
+        {
+            "key": "field_triztek_social_x",
+            "label": "X",
+            "name": "social_x",
+            "type": "url"
+        },
+        {
+            "key": "field_triztek_social_linkedin",
+            "label": "LinkedIn",
+            "name": "social_linkedin",
+            "type": "url"
+        },
+        {
+            "key": "field_triztek_social_instagram",
+            "label": "Instagram",
+            "name": "social_instagram",
+            "type": "url"
+        },
+        {
+            "key": "field_triztek_footer_tab_bottom",
+            "label": "Bottom",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_triztek_footer_copyright",
+            "label": "Copyright",
+            "name": "footer_copyright",
+            "type": "text",
+            "instructions": "The year is added automatically. All of the footer's links are under Appearance > Menus."
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "triztek-settings"
+            }
+        ]
+    ],
+    "menu_order": 3,
+    "active": true,
+    "modified": 1796895000
+}

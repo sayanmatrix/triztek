@@ -1,0 +1,143 @@
+/* What We Do section: services that open one at a time */
+
+.services {
+	--swap-time: 0.5s; /* How long one service takes to fade into another */
+
+	margin-top: var(--space-50);
+}
+
+.services__item + .services__item {
+	margin-top: clamp(var(--space-20), 2.6vw, var(--space-50));
+}
+
+.services summary {
+	color: #8a8d93; /* Darker than Figma's #bfc0c0, which is too pale to read */
+	font-size: var(--text-3xl);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--leading-tight);
+	list-style: none;
+	cursor: pointer;
+}
+
+.services summary::-webkit-details-marker {
+	display: none;
+}
+
+.services summary:hover {
+	color: var(--color-navy);
+}
+
+.services [open] > summary {
+	color: var(--color-red);
+	font-weight: var(--font-weight-bold);
+	cursor: default;
+}
+
+.services h3 {
+	color: inherit;
+	font: inherit;
+}
+
+.services__text {
+	margin-top: var(--space-20);
+	font-size: var(--text-2xl);
+}
+
+.services__media {
+	margin-block: var(--space-30);
+}
+
+.services__media img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 960 / 491;
+	object-fit: cover;
+	border-radius: clamp(var(--radius-lg), 2.6vw, var(--radius-2xl));
+	box-shadow: var(--shadow-glow);
+}
+
+.services__media .button {
+	margin-top: var(--space-30);
+}
+
+/* When a service opens, its headline turns red and its text fades in */
+@media (prefers-reduced-motion: no-preference) {
+	.services summary {
+		transition: color var(--time-medium), font-weight var(--time-medium);
+	}
+
+	.services [open] .services__text {
+		animation: service-fade var(--swap-time);
+	}
+}
+
+/* On smaller screens, the image fades in below the text */
+@media (max-width: 1023.98px) and (prefers-reduced-motion: no-preference) {
+	.services [open] .services__media {
+		animation: service-fade var(--swap-time);
+	}
+
+	.services [open] img {
+		animation: service-grow var(--swap-time);
+	}
+}
+
+@keyframes service-fade {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes service-grow {
+	from {
+		scale: 0.97;
+	}
+}
+
+/* On larger screens, the open service's image and button sit to the right of the list */
+@media (min-width: 1024px) {
+	.services {
+		position: relative;
+		min-height: calc(min(100vw - 2 * var(--gutter), var(--container)) * 0.2854 + 4.875rem); /* Room for the image and button */
+		padding-top: clamp(1.25rem, 4.1667vw, 5rem);
+	}
+
+	.services__item {
+		width: 40.1%;
+	}
+
+	.services__media {
+		position: absolute;
+		top: 0;
+		right: 0;
+		width: 55.8%;
+		margin-block: 0;
+	}
+
+	/* Closed services stay on the page but out of sight, so one image can fade into another */
+	.services__item::details-content {
+		content-visibility: visible;
+	}
+
+	.services__item:not([open]) .services__text {
+		display: none;
+	}
+
+	.services__item:not([open]) .services__media {
+		visibility: hidden;
+		opacity: 0;
+		pointer-events: none;
+	}
+
+	.services__item:not([open]) img {
+		scale: 0.97;
+	}
+}
+
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+	.services__media,
+	.services__media img {
+		transition: var(--swap-time);
+		transition-property: opacity, scale, visibility;
+	}
+}

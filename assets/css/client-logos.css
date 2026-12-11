@@ -1,0 +1,122 @@
+/* Client logos: a row that scrolls by itself. It stays still for visitors who've turned off animations. */
+
+.client-logos {
+	--logo-height: 3.125rem; /* 50px */
+	--logo-gap: clamp(2.5rem, 5.8vw, 7rem); /* 40 to 112px */
+	--loop-time: 30s;
+
+	position: relative;
+	margin-top: clamp(2.5rem, 3.33vw, 4rem);
+}
+
+@media (min-width: 640px) {
+	.client-logos {
+		--logo-height: 4.375rem; /* 70px */
+		--loop-time: 40s;
+	}
+}
+
+@media (min-width: 1024px) {
+	.client-logos {
+		--logo-height: clamp(3.125rem, 6.4vw - 0.6rem, 6.25rem); /* 56 to 100px */
+	}
+}
+
+/* Hides the logos' white boxes by blending them into the background */
+.client-logos__strip {
+	mix-blend-mode: multiply;
+}
+
+.client-logos__list {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--space-10) var(--logo-gap);
+	padding: 0;
+	list-style: none;
+}
+
+/* The copy, which only the scrolling row needs */
+.client-logos__list[aria-hidden] {
+	display: none;
+}
+
+.client-logos img {
+	display: block;
+	width: auto;
+	max-width: none;
+	height: var(--logo-height);
+	filter: grayscale(1);
+	opacity: 0.61;
+}
+
+@media (hover: hover) {
+	.client-logos img:hover {
+		filter: none;
+		opacity: 1;
+	}
+}
+
+.client-logos__pause {
+	display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.client-logos img {
+		transition: filter var(--time-medium), opacity var(--time-medium);
+	}
+
+	.client-logos__strip {
+		display: flex;
+		gap: var(--logo-gap);
+		overflow: hidden;
+		mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); /* Fades the edges */
+	}
+
+	.client-logos__list,
+	.client-logos__list[aria-hidden] {
+		display: flex;
+		flex: none;
+		flex-wrap: nowrap;
+		justify-content: space-around;
+		min-width: 100%;
+		animation: client-logos var(--loop-time) linear infinite;
+	}
+
+	.client-logos__strip:hover .client-logos__list,
+	.client-logos.is-off-screen .client-logos__list,
+	.client-logos:has([aria-pressed="true"]) .client-logos__list {
+		animation-play-state: paused;
+	}
+
+	/* The pause button shows when a keyboard user tabs to it. With a mouse, pointing at the logos pauses them. */
+	.client-logos__pause:not([hidden]) {
+		display: block;
+		position: absolute;
+		right: 0;
+		bottom: 100%;
+		padding: 0.5rem 1rem;
+		border: 1px solid var(--color-navy);
+		border-radius: var(--radius-pill);
+		background: var(--color-white);
+		color: var(--color-navy);
+		font-size: var(--text-sm);
+	}
+
+	.client-logos__pause[aria-pressed="true"] {
+		background: var(--color-navy);
+		color: var(--color-white);
+	}
+
+	.client-logos__pause:not(:focus) {
+		opacity: 0;
+		pointer-events: none;
+	}
+}
+
+/* Moves both lists left by the length of one, so the copy ends up where the first one began */
+@keyframes client-logos {
+	to {
+		translate: calc(-100% - var(--logo-gap));
+	}
+}

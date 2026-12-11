@@ -1,0 +1,41 @@
+{
+    "key": "group_triztek_contact",
+    "title": "Contact",
+    "fields": [
+        {
+            "key": "field_triztek_contact_tag",
+            "label": "Tag",
+            "name": "contact_tag",
+            "type": "text",
+            "instructions": "The small label above the heading."
+        },
+        {
+            "key": "field_triztek_contact_heading",
+            "label": "Heading",
+            "name": "contact_heading",
+            "type": "text",
+            "instructions": "Leave empty to hide the whole section. The form itself is under Site Settings."
+        },
+        {
+            "key": "field_triztek_contact_intro",
+            "label": "Intro",
+            "name": "contact_intro",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 70,
+    "active": true,
+    "modified": 1796926847
+}

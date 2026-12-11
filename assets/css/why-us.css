@@ -1,0 +1,64 @@
+/* Why Choose Us section */
+
+.why-us {
+	display: grid;
+	gap: var(--space-50);
+}
+
+.why-us__button {
+	margin-top: var(--space-50);
+}
+
+.why-us__list {
+	display: grid;
+	gap: clamp(2.5rem, 3.5vw, 4.1875rem) clamp(1.875rem, 3.85vw, 4.625rem);
+	padding: 0;
+	list-style: none;
+}
+
+.why-us__icon {
+	display: grid;
+	place-items: center;
+	width: 55px;
+	height: 55px;
+	border-radius: var(--radius-sm);
+	background: var(--color-red);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.why-us__icon {
+		transition: scale var(--time-medium) var(--ease-out);
+	}
+
+	.why-us li:hover .why-us__icon {
+		scale: 1.08;
+	}
+}
+
+.why-us .card-title {
+	margin: var(--space-20) 0 var(--space-10);
+}
+
+@media (min-width: 640px) {
+	.why-us__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1024px) {
+	.why-us__list {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1440px) {
+	.why-us {
+		grid-template-columns: minmax(0, 445fr) minmax(0, 1186fr);
+		column-gap: 4.65vw;
+		align-items: center;
+	}
+
+	.why-us__list {
+		padding: var(--space-30) 1.93vw 0 0;
+	}
+}

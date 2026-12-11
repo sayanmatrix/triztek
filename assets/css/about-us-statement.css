@@ -1,0 +1,57 @@
+/* About Us page: who Triz Tech is. The phone number's styles are in why-sap.css. */
+
+.about-us-statement {
+	--container: clamp(52rem, 81.25vw, 97.5rem); /* Narrower than the other sections, at every screen size */
+
+	margin-top: 0; /* The space above is part of the banner */
+	text-align: center;
+}
+
+/* Use cases */
+
+.about-us-statement__examples {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--space-10) var(--space-20);
+	padding: 0;
+	list-style: none;
+}
+
+.about-us-statement__examples li {
+	display: flex;
+	align-items: center;
+	gap: var(--space-5);
+	min-height: 2rem;
+	padding: var(--space-5) var(--space-10);
+	border: 1px solid var(--color-border-blue);
+	border-radius: var(--radius-pill);
+	background: rgb(247 248 250 / 20%);
+	font-size: var(--text-sm);
+	text-align: left;
+}
+
+/* Text */
+
+.about-us-statement__text {
+	margin-top: var(--space-20);
+	color: var(--color-title);
+	font-size: var(--text-3xl);
+	font-weight: var(--font-weight-regular);
+	line-height: 1.39;
+}
+
+.about-us-statement__more {
+	margin-top: var(--space-30);
+}
+
+/* Phone number and button */
+
+.about-us-statement__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-20);
+	margin-top: 2.5rem;
+}

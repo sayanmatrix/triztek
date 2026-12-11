@@ -1,0 +1,65 @@
+/* About Us page: heading, photo and the stats band, on a tinted background that starts behind the header */
+
+.about-us-hero {
+	margin-top: calc(-1 * var(--header-height)); /* Starts at the top of the page, behind the header */
+	padding-block: calc(var(--header-height) + 1.25rem) calc(var(--section-gap) + 0.5rem);
+	background:
+		linear-gradient(transparent 90%, var(--color-white)),
+		url("../images/hero-background.png") 0 0 / 100% 100% no-repeat; /* The same tint as the Home page's hero, fading to white */
+}
+
+/* The text, with the image below it, or beside it from 1024px */
+.about-us-hero__main {
+	display: grid;
+	gap: var(--space-50) 2rem;
+	align-items: center;
+}
+
+.about-us-hero .tag {
+	font-weight: var(--font-weight-semibold);
+}
+
+.about-us-hero__title {
+	margin-top: var(--space-14);
+	font-size: var(--text-4xl);
+	line-height: var(--leading-body);
+}
+
+.about-us-hero__intro {
+	max-width: 36rem;
+	margin-top: var(--space-30);
+	font-weight: var(--font-weight-bold);
+	letter-spacing: var(--tracking-wide);
+	line-height: 1.75;
+}
+
+.about-us-hero__image {
+	display: block;
+	width: 100%;
+}
+
+.about-us-hero .stats {
+	margin-top: clamp(2.5rem, 4.1146vw, 4.9375rem); /* 40 to 79px */
+}
+
+@media (min-width: 1024px) {
+	.about-us-hero {
+		padding-top: calc(var(--header-height) - 0.5625rem);
+	}
+
+	.about-us-hero__main {
+		grid-template-columns: minmax(0, 812fr) minmax(0, 876fr);
+	}
+
+	.about-us-hero__text {
+		padding-block: 2.5rem;
+	}
+
+	.about-us-hero__intro {
+		max-width: clamp(27rem, 30vw, 36rem);
+	}
+
+	.about-us-hero__image {
+		width: 91.55%;
+	}
+}

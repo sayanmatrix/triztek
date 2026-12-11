@@ -1,0 +1,50 @@
+{
+    "key": "group_triztek_about_us_panel",
+    "title": "Closing Message",
+    "fields": [
+        {
+            "key": "field_triztek_about_us_panel_heading",
+            "label": "Heading",
+            "name": "about_us_panel_heading",
+            "type": "text",
+            "instructions": "Leave empty to hide the whole section."
+        },
+        {
+            "key": "field_triztek_about_us_panel_text",
+            "label": "Text",
+            "name": "about_us_panel_text",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        },
+        {
+            "key": "field_triztek_about_us_panel_heading_2",
+            "label": "Second heading",
+            "name": "about_us_panel_heading_2",
+            "type": "text",
+            "instructions": "Leave empty to hide the right side."
+        },
+        {
+            "key": "field_triztek_about_us_panel_text_2",
+            "label": "Second text",
+            "name": "about_us_panel_text_2",
+            "type": "wysiwyg",
+            "tabs": "visual",
+            "toolbar": "basic",
+            "media_upload": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/about-us.php"
+            }
+        ]
+    ],
+    "menu_order": 40,
+    "active": true,
+    "modified": 1796987738
+}

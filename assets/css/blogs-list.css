@@ -1,0 +1,128 @@
+/* Blogs page: the articles, and the page numbers below them. The cards' own styles are in blog.css. */
+
+.blogs-list {
+	margin-top: clamp(2.5rem, 4.9vw, 5.875rem); /* 40 to 94px */
+}
+
+.blogs-list .blog__list {
+	margin-top: 0;
+}
+
+/* Page numbers. WordPress uses its own classes for some of them: .nav-links on lists without a design, and .post-page-numbers in articles split into pages. */
+
+.pagination {
+	margin-top: clamp(2.5rem, 3.6458vw, 4.375rem); /* 40 to 70px */
+}
+
+.pagination,
+.pagination .nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-10);
+}
+
+.pagination :is(.page-numbers, .post-page-numbers) {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-5);
+	min-width: 3rem;
+	height: 3rem;
+	padding-inline: var(--space-10);
+	border: 1px solid var(--color-text);
+	border-radius: var(--radius-pill);
+	background: var(--color-white);
+	color: var(--color-navy);
+	font-weight: var(--font-weight-semibold);
+	text-decoration: none;
+}
+
+/* The page you're on */
+.pagination .current {
+	border-color: var(--color-navy);
+	background: var(--color-navy);
+	color: var(--color-white);
+}
+
+/* The "…" where numbers are left out */
+.pagination .page-numbers.dots {
+	min-width: 0;
+	border: 0;
+	background: none;
+}
+
+/* Previous and next buttons */
+
+.pagination .prev {
+	padding-right: var(--space-20);
+}
+
+.pagination .next {
+	padding-left: var(--space-20);
+}
+
+/* The arrow, in the button's text color */
+.pagination .prev::before,
+.pagination .next::after {
+	content: "";
+	width: 1.25rem;
+	height: 1.25rem;
+	background: currentColor;
+	mask: url("../images/icon-previous.svg") center no-repeat;
+}
+
+.pagination .next::after {
+	rotate: 180deg;
+}
+
+/* A button with no page to go to */
+.pagination span:is(.prev, .next) {
+	opacity: 0.5;
+}
+
+@media (hover: hover) {
+	.pagination a:is(:hover, :focus-visible) {
+		border-color: var(--color-red-dark);
+		background: var(--color-red-dark);
+		color: var(--color-white);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.pagination :is(.page-numbers, .post-page-numbers) {
+		transition: var(--time-fast);
+		transition-property: background-color, border-color, color;
+	}
+}
+
+/* On phones the buttons show only their arrows, with the text kept for screen readers. Everything shrinks to fit on one line. */
+@media (max-width: 639.98px) {
+	.pagination,
+	.pagination .nav-links {
+		flex-wrap: nowrap;
+		gap: 0.25rem;
+	}
+
+	.pagination :is(.page-numbers, .post-page-numbers) {
+		flex: 0 1 2.75rem;
+		min-width: 0;
+		height: auto;
+		aspect-ratio: 1;
+		padding: 0;
+	}
+
+	.pagination .page-numbers.dots {
+		flex: none;
+		aspect-ratio: auto;
+	}
+
+	.pagination__text {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+}
