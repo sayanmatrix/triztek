@@ -38,3 +38,44 @@ Work in small phases and stop for approval after each one:
 
 - Never touch anything outside this site folder.
 - Do not deploy anywhere without asking first.
+
+## File structure
+
+- `style.css`: theme header only. Styles live in `assets/css/`.
+- `functions.php`: setup, asset loading (add each new CSS file to the list in `triztek_enqueue_assets()`), Site Settings options page, helpers (`triztek_link()`, `triztek_highlight()`, `triztek_phone_url()`, `triztek_whatsapp_url()`).
+- `front-page.php`, `home.php` (Blogs page), `single.php`, `index.php` (fallback).
+- `page-templates/`: one file per page with its own layout (`about-us.php`, `contact-us.php`, `services.php`). Each template only calls `get_template_part()` in page order.
+- `template-parts/`: one file per section, with a matching `assets/css/<section>.css`.
+- `inc/`: Enquiries, newsletter subscribers and Contact Form 7 storage.
+- `acf-json/`: SCF field groups, one JSON file per group, named `group_triztek_<section>.json`.
+- `assets/images/`: icons and SVGs; `assets/fonts/`: self-hosted Plus Jakarta Sans.
+- `tests/`: Playground blueprint, sample content (`seed.php`), screenshot and verify scripts.
+
+## SCF workflow
+
+1. SCF loads and saves field groups as JSON in this theme's `acf-json/` folder by default, because the folder exists. Don't add a custom save path.
+2. Name groups `group_triztek_<section>` and keys `field_triztek_<name>`. Prefix field names with the section, such as `services_hero_heading`, so names never clash between groups.
+3. Set the location rule to the page template (`page-templates/services.php`) or to the `triztek-settings` options page for site-wide content.
+4. In templates, read values with `get_field()` and escape them (`esc_html`, `esc_url`, `wp_kses_post`). Hide a section when its heading field is empty, as the existing parts do.
+5. Image fields return an ID (use `wp_get_attachment_image()`); link fields return an array (use `triztek_link()`).
+6. When a template is edited only through fields, add it to the `$templates` list in `triztek_disable_home_block_editor()`.
+7. When you add or change fields, add sample values for them in `tests/seed.php`, so Playground renders the section.
+8. On the Studio site, the JSON files appear under Custom Fields > Field Groups > Sync available. Sync them there to load changes into the database.
+
+## Verify steps
+
+Every page or section change is checked in a real browser before it's done:
+
+1. `npm ci` (first time), then `npx playwright install --with-deps chromium`.
+2. `npm run verify`: starts WordPress Playground with `tests/blueprint.json` (installs Secure Custom Fields and Contact Form 7, activates this theme, runs `tests/seed.php`), waits for `/services/`, then saves full-page screenshots at 375, 768 and 1440px to `tests/screenshots/` and stops Playground. Pass paths to check other pages: `npm run verify -- /services/ /about-us/`.
+3. Or run the two halves yourself: `npm run playground` in one terminal, `npm run shots` in another. Behind a proxy, start Playground with `NODE_USE_ENV_PROXY=1 npm run playground`, because Node's fetch ignores `HTTPS_PROXY` otherwise.
+4. The run fails if a page returns an HTTP error, prints a PHP error or logs a JavaScript error. `tests/screenshots/report.json` lists what was saved and any problems.
+5. Compare the screenshots with the Figma frame at the same widths and fix differences before calling the work done.
+6. `tests/screenshots/` is ignored by git. To show screenshots in a pull request, commit them to the branch under `docs/screenshots/` or attach them to the PR.
+
+## Cloud runs
+
+- Work on a `claude/` branch and open a pull request. Never push to `master`, never force-push, and never merge.
+- Never commit `wp-config.php`, `uploads/`, a database dump, `.env` files or `node_modules/`.
+- Playground is the only WordPress a cloud run has. It starts empty each time and is filled by `tests/seed.php`, so seed every field a page needs.
+- The Contact Form 7 forms in `tests/seed.php` are close copies, not the real forms on the Studio site.

@@ -1,0 +1,18 @@
+{
+	"name": "triztek-theme",
+	"private": true,
+	"description": "Triz Tech WordPress theme: Playground preview and screenshot checks.",
+	"type": "module",
+	"scripts": {
+		"playground": "wp-playground-cli server --auto-mount --blueprint=./tests/blueprint.json --port=9400",
+		"shots": "node tests/screenshot.mjs",
+		"verify": "node tests/verify.mjs"
+	},
+	"devDependencies": {
+		"@wp-playground/cli": "3.1.68",
+		"playwright": "1.66.0"
+	},
+	"engines": {
+		"node": ">=20.18"
+	}
+}
