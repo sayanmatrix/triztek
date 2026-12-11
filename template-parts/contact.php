@@ -5,8 +5,11 @@
  * @package triztek
  */
 
+// Other pages can pass 'post_id' to show the home page's heading and intro.
+$post_id = $args['post_id'] ?? false;
+
 // Leaving the heading empty hides the section.
-if ( ! get_field( 'contact_heading' ) ) {
+if ( ! get_field( 'contact_heading', $post_id ) ) {
 	return;
 }
 ?>
@@ -18,6 +21,7 @@ if ( ! get_field( 'contact_heading' ) ) {
 		array(
 			'section' => 'contact',
 			'class'   => 'section-header--left',
+			'post_id' => $post_id,
 		)
 	);
 

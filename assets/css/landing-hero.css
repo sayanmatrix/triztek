@@ -1,0 +1,72 @@
+/* Banner at the top of Service, Solution, Industry and Service Area pages, and their listing pages.
+   On a sky-blue tint that starts behind the header, like the other pages' heroes. */
+
+.landing-hero {
+	margin-top: calc(-1 * var(--header-height)); /* Starts at the top of the page, behind the header */
+	padding-block: calc(var(--header-height) + 1.25rem) calc(var(--section-gap) - 1rem);
+	background:
+		linear-gradient(transparent 85%, var(--color-white)),
+		url("../images/hero-background.png") 0 0 / 100% 100% no-repeat;
+}
+
+/* The text, with the image below it, or beside it from 1024px */
+.landing-hero__main {
+	display: grid;
+	gap: var(--space-50) 2rem;
+	align-items: center;
+}
+
+.landing-hero .tag {
+	font-weight: var(--font-weight-semibold);
+	text-transform: uppercase;
+}
+
+.landing-hero__title {
+	margin-top: var(--space-30);
+	font-size: var(--text-5xl);
+	line-height: 1.07; /* 60px on 56px, from Figma */
+}
+
+/* The red part goes on its own line, as in the Figma banners */
+.landing-hero__title .highlight {
+	display: block;
+}
+
+.landing-hero__intro {
+	max-width: 36rem;
+	margin-top: var(--space-30);
+	font-weight: var(--font-weight-bold);
+	letter-spacing: var(--tracking-wide);
+	line-height: 1.75;
+}
+
+.landing-hero__button {
+	margin-top: var(--space-30);
+}
+
+.landing-hero__image {
+	display: block;
+	width: 100%;
+	border-radius: clamp(var(--radius-md), 2.6vw, var(--radius-2xl));
+}
+
+/* Listing pages have no image, so the text sits in the middle */
+.landing-hero--listing {
+	text-align: center;
+}
+
+.landing-hero--listing .landing-hero__intro {
+	margin-inline: auto;
+	max-width: 48rem;
+}
+
+@media (min-width: 1024px) {
+	.landing-hero {
+		padding-top: calc(var(--header-height) + 2.5rem);
+	}
+
+	.landing-hero__main:has(.landing-hero__image) {
+		grid-template-columns: minmax(0, 720fr) minmax(0, 882fr);
+		column-gap: clamp(2rem, 6.4vw, 7.375rem);
+	}
+}

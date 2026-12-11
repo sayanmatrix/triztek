@@ -1,0 +1,60 @@
+/* Cards with icons, such as key benefits or modules: blue-outlined, three or four to a row */
+
+.landing-cards__list {
+	display: grid;
+	gap: var(--space-20);
+	margin-top: var(--space-50);
+	padding: 0;
+	list-style: none;
+}
+
+.landing-cards__card {
+	padding: 1.3125rem var(--space-30) var(--space-30);
+	border: 1px solid var(--color-border-blue);
+	border-radius: var(--radius-md);
+	background: rgb(255 255 255 / 20%);
+}
+
+.landing-cards__icon {
+	display: block;
+	width: 3rem;
+	height: 3rem;
+	object-fit: contain;
+	margin-bottom: var(--space-20);
+}
+
+.landing-cards .card-title {
+	font-weight: var(--font-weight-semibold);
+}
+
+.landing-cards__card p {
+	margin-top: var(--space-10);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.landing-cards__card {
+		transition: box-shadow var(--time-medium) var(--ease-out);
+	}
+
+	.landing-cards__card:hover {
+		box-shadow: var(--shadow-glow);
+	}
+}
+
+@media (min-width: 640px) {
+	.landing-cards__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1024px) {
+	.landing-cards__list {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1440px) {
+	.landing-cards__list--4 {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}

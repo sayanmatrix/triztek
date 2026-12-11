@@ -1,0 +1,781 @@
+{
+    "key": "group_triztek_landing",
+    "title": "Page Content",
+    "fields": [
+        {
+            "key": "field_triztek_landing_hero_tab",
+            "label": "Banner",
+            "name": "",
+            "type": "tab",
+            "placement": "top"
+        },
+        {
+            "key": "field_triztek_landing_hero_tag",
+            "label": "Tag",
+            "name": "landing_hero_tag",
+            "type": "text",
+            "instructions": "The small label above the heading, such as SAP Business One Partner."
+        },
+        {
+            "key": "field_triztek_landing_hero_heading",
+            "label": "Heading",
+            "name": "landing_hero_heading",
+            "type": "text",
+            "instructions": "Leave empty to use the title.",
+            "wrapper": {
+                "width": "60",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_landing_hero_red",
+            "label": "Words in red",
+            "name": "landing_hero_red",
+            "type": "text",
+            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+            "wrapper": {
+                "width": "40",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_triztek_landing_hero_intro",
+            "label": "Intro",
+            "name": "landing_hero_intro",
+            "type": "textarea",
+            "rows": 3,
+            "new_lines": ""
+        },
+        {
+            "key": "field_triztek_landing_hero_button",
+            "label": "Button",
+            "name": "landing_hero_button",
+            "type": "link",
+            "return_format": "array",
+            "instructions": "Optional."
+        },
+        {
+            "key": "field_triztek_landing_hero_image",
+            "label": "Image",
+            "name": "landing_hero_image",
+            "type": "image",
+            "return_format": "id",
+            "preview_size": "medium",
+            "instructions": "Shown on the right on large screens. Best at 1760 x 880 pixels. Also used on the listing page card when there is no featured image."
+        },
+        {
+            "key": "field_triztek_landing_sections_tab",
+            "label": "Sections",
+            "name": "",
+            "type": "tab",
+            "placement": "top"
+        },
+        {
+            "key": "field_triztek_landing_sections",
+            "label": "Sections",
+            "name": "landing_sections",
+            "type": "flexible_content",
+            "instructions": "Add the sections in page order. The enquiry form from the home page is added at the end of every page.",
+            "button_label": "Add section",
+            "layouts": {
+                "layout_triztek_landing_overview": {
+                    "key": "layout_triztek_landing_overview",
+                    "name": "overview",
+                    "label": "Overview panel",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_overview_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_overview"
+                        },
+                        {
+                            "key": "field_triztek_landing_overview_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_overview"
+                        },
+                        {
+                            "key": "field_triztek_landing_overview_text",
+                            "label": "Text",
+                            "name": "text",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_overview"
+                        },
+                        {
+                            "key": "field_triztek_landing_overview_side_heading",
+                            "label": "Second column heading",
+                            "name": "side_heading",
+                            "type": "text",
+                            "instructions": "Optional. Fill this in to split the panel into two columns.",
+                            "wrapper": {
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_overview"
+                        },
+                        {
+                            "key": "field_triztek_landing_overview_side_red",
+                            "label": "Second column words in red",
+                            "name": "side_red",
+                            "type": "text",
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_overview"
+                        },
+                        {
+                            "key": "field_triztek_landing_overview_side_points",
+                            "label": "Second column points",
+                            "name": "side_points",
+                            "type": "textarea",
+                            "instructions": "One point per line, shown as a bulleted list.",
+                            "rows": 5,
+                            "new_lines": "",
+                            "parent_layout": "layout_triztek_landing_overview"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_text": {
+                    "key": "layout_triztek_landing_text",
+                    "name": "text",
+                    "label": "Heading and text",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_text_tag",
+                            "label": "Tag",
+                            "name": "tag",
+                            "type": "text",
+                            "instructions": "The small label above the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_text"
+                        },
+                        {
+                            "key": "field_triztek_landing_text_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_text"
+                        },
+                        {
+                            "key": "field_triztek_landing_text_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_text"
+                        },
+                        {
+                            "key": "field_triztek_landing_text_intro",
+                            "label": "Text",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_text"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_challenges": {
+                    "key": "layout_triztek_landing_challenges",
+                    "name": "challenges",
+                    "label": "Challenges list",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_challenges_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "60",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_challenges"
+                        },
+                        {
+                            "key": "field_triztek_landing_challenges_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_challenges"
+                        },
+                        {
+                            "key": "field_triztek_landing_challenges_points",
+                            "label": "Points",
+                            "name": "points",
+                            "type": "textarea",
+                            "instructions": "One point per line, each shown with an arrow.",
+                            "rows": 4,
+                            "new_lines": "",
+                            "parent_layout": "layout_triztek_landing_challenges"
+                        },
+                        {
+                            "key": "field_triztek_landing_challenges_text",
+                            "label": "Text below the points",
+                            "name": "text",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_challenges"
+                        },
+                        {
+                            "key": "field_triztek_landing_challenges_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "instructions": "Shown on the right on large screens. Best at 1700 x 870 pixels or larger.",
+                            "parent_layout": "layout_triztek_landing_challenges"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_panel": {
+                    "key": "layout_triztek_landing_panel",
+                    "name": "panel",
+                    "label": "Dark panel with items",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_panel_tag",
+                            "label": "Tag",
+                            "name": "tag",
+                            "type": "text",
+                            "instructions": "The small label above the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_panel"
+                        },
+                        {
+                            "key": "field_triztek_landing_panel_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_panel"
+                        },
+                        {
+                            "key": "field_triztek_landing_panel_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_panel"
+                        },
+                        {
+                            "key": "field_triztek_landing_panel_intro",
+                            "label": "Intro",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_panel"
+                        },
+                        {
+                            "key": "field_triztek_landing_panel_items",
+                            "label": "Items",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "Shown two to a row on large screens.",
+                            "layout": "block",
+                            "collapsed": "field_triztek_landing_panel_item_title",
+                            "button_label": "Add item",
+                            "sub_fields": [
+                                {
+                                    "key": "field_triztek_landing_panel_item_icon",
+                                    "label": "Icon",
+                                    "name": "icon",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "instructions": "A white icon, about 50 pixels square.",
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_triztek_landing_panel_item_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_triztek_landing_panel_item_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "rows": 2
+                                }
+                            ],
+                            "parent_layout": "layout_triztek_landing_panel"
+                        },
+                        {
+                            "key": "field_triztek_landing_panel_image",
+                            "label": "Image",
+                            "name": "image",
+                            "type": "image",
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "instructions": "Optional. Shown on the right of the panel on large screens.",
+                            "parent_layout": "layout_triztek_landing_panel"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_tabs": {
+                    "key": "layout_triztek_landing_tabs",
+                    "name": "tabs",
+                    "label": "Benefits that open one at a time",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_tabs_tag",
+                            "label": "Tag",
+                            "name": "tag",
+                            "type": "text",
+                            "instructions": "The small label above the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_tabs"
+                        },
+                        {
+                            "key": "field_triztek_landing_tabs_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_tabs"
+                        },
+                        {
+                            "key": "field_triztek_landing_tabs_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_tabs"
+                        },
+                        {
+                            "key": "field_triztek_landing_tabs_intro",
+                            "label": "Intro",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_tabs"
+                        },
+                        {
+                            "key": "field_triztek_landing_tabs_items",
+                            "label": "Benefits",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "The first one starts open.",
+                            "layout": "block",
+                            "collapsed": "field_triztek_landing_tabs_item_title",
+                            "button_label": "Add benefit",
+                            "sub_fields": [
+                                {
+                                    "key": "field_triztek_landing_tabs_item_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "required": 1
+                                },
+                                {
+                                    "key": "field_triztek_landing_tabs_item_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "wysiwyg",
+                                    "tabs": "visual",
+                                    "toolbar": "basic",
+                                    "media_upload": 0
+                                },
+                                {
+                                    "key": "field_triztek_landing_tabs_item_image",
+                                    "label": "Image",
+                                    "name": "image",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "instructions": "Shown on the right on large screens. Best at 1920 x 980 pixels."
+                                }
+                            ],
+                            "parent_layout": "layout_triztek_landing_tabs"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_cards": {
+                    "key": "layout_triztek_landing_cards",
+                    "name": "cards",
+                    "label": "Cards with icons",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_cards_tag",
+                            "label": "Tag",
+                            "name": "tag",
+                            "type": "text",
+                            "instructions": "The small label above the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_cards"
+                        },
+                        {
+                            "key": "field_triztek_landing_cards_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_cards"
+                        },
+                        {
+                            "key": "field_triztek_landing_cards_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_cards"
+                        },
+                        {
+                            "key": "field_triztek_landing_cards_intro",
+                            "label": "Intro",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_cards"
+                        },
+                        {
+                            "key": "field_triztek_landing_cards_columns",
+                            "label": "Cards per row",
+                            "name": "columns",
+                            "type": "select",
+                            "instructions": "On large screens.",
+                            "choices": {
+                                "3": "3",
+                                "4": "4"
+                            },
+                            "default_value": "3",
+                            "return_format": "value",
+                            "parent_layout": "layout_triztek_landing_cards"
+                        },
+                        {
+                            "key": "field_triztek_landing_cards_items",
+                            "label": "Cards",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "Drag to reorder.",
+                            "layout": "block",
+                            "collapsed": "field_triztek_landing_cards_item_title",
+                            "button_label": "Add card",
+                            "sub_fields": [
+                                {
+                                    "key": "field_triztek_landing_cards_item_icon",
+                                    "label": "Icon",
+                                    "name": "icon",
+                                    "type": "image",
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "instructions": "Optional. A navy line icon, about 48 pixels square.",
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_triztek_landing_cards_item_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_triztek_landing_cards_item_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "rows": 3
+                                }
+                            ],
+                            "parent_layout": "layout_triztek_landing_cards"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                },
+                "layout_triztek_landing_why": {
+                    "key": "layout_triztek_landing_why",
+                    "name": "why",
+                    "label": "Why choose us",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_triztek_landing_why_tag",
+                            "label": "Tag",
+                            "name": "tag",
+                            "type": "text",
+                            "instructions": "The small label above the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_why"
+                        },
+                        {
+                            "key": "field_triztek_landing_why_heading",
+                            "label": "Heading",
+                            "name": "heading",
+                            "type": "text",
+                            "required": 1,
+                            "wrapper": {
+                                "width": "40",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_why"
+                        },
+                        {
+                            "key": "field_triztek_landing_why_red",
+                            "label": "Words in red",
+                            "name": "red",
+                            "type": "text",
+                            "instructions": "The part of the heading to show in red. Type it exactly as it appears in the heading.",
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "parent_layout": "layout_triztek_landing_why"
+                        },
+                        {
+                            "key": "field_triztek_landing_why_intro",
+                            "label": "Intro",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "tabs": "visual",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "parent_layout": "layout_triztek_landing_why"
+                        },
+                        {
+                            "key": "field_triztek_landing_why_button",
+                            "label": "Button",
+                            "name": "button",
+                            "type": "link",
+                            "return_format": "array",
+                            "parent_layout": "layout_triztek_landing_why"
+                        },
+                        {
+                            "key": "field_triztek_landing_why_items",
+                            "label": "Reasons",
+                            "name": "items",
+                            "type": "repeater",
+                            "instructions": "Shown three to a row on large screens.",
+                            "layout": "block",
+                            "collapsed": "field_triztek_landing_why_item_title",
+                            "button_label": "Add reason",
+                            "sub_fields": [
+                                {
+                                    "key": "field_triztek_landing_why_item_icon",
+                                    "label": "Icon",
+                                    "name": "icon",
+                                    "type": "select",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "25",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "choices": {
+                                        "handshake": "Handshake",
+                                        "support": "Headset",
+                                        "settings": "Gear",
+                                        "shield": "Shield",
+                                        "award": "Award",
+                                        "chart": "Bar chart"
+                                    },
+                                    "return_format": "value"
+                                },
+                                {
+                                    "key": "field_triztek_landing_why_item_title",
+                                    "label": "Title",
+                                    "name": "title",
+                                    "type": "text",
+                                    "required": 1,
+                                    "wrapper": {
+                                        "width": "75",
+                                        "class": "",
+                                        "id": ""
+                                    }
+                                },
+                                {
+                                    "key": "field_triztek_landing_why_item_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "rows": 2
+                                }
+                            ],
+                            "parent_layout": "layout_triztek_landing_why"
+                        }
+                    ],
+                    "min": "",
+                    "max": ""
+                }
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "triztek_service"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "triztek_solution"
+            }
+        ],
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "triztek_industry"
+            }
+        ],
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/service-area.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "hide_on_screen": [
+        "the_content"
+    ],
+    "active": true,
+    "modified": 1796999076
+}

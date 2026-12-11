@@ -1,0 +1,43 @@
+/* Overview panel: a rounded sky-blue box with centered text, or two columns */
+
+.landing-overview__panel {
+	display: grid;
+	gap: var(--space-50) clamp(2rem, 7vw, 8.5rem);
+	padding: clamp(2rem, 4.2vw, 4.6875rem) clamp(1.25rem, 7.7vw, 9.25rem);
+	border: 1px solid var(--color-border-blue);
+	border-radius: clamp(var(--radius-lg), 2.1vw, var(--radius-xl));
+	background: linear-gradient(180deg, rgb(198 225 255 / 55%), rgb(198 225 255 / 15%));
+}
+
+.landing-overview h2 {
+	font-size: var(--text-3xl);
+	line-height: 1.28;
+}
+
+.landing-overview__text,
+.landing-overview__points {
+	margin-top: var(--space-20);
+	line-height: 1.75;
+}
+
+/* One column: centered, like Figma's Service overview */
+.landing-overview__panel:not(.landing-overview__panel--split) {
+	text-align: center;
+}
+
+.landing-overview__points {
+	display: grid;
+	gap: var(--space-10);
+	padding-left: 1.25em;
+}
+
+.landing-overview__points li::marker {
+	color: var(--color-red);
+}
+
+@media (min-width: 1024px) {
+	.landing-overview__panel--split {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		padding-inline: clamp(2rem, 3.85vw, 4.625rem);
+	}
+}

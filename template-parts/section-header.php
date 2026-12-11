@@ -5,14 +5,25 @@
  * Needs the start of the section's field names. Can also take an extra class, and the part of the heading to show in red. For example:
  * get_template_part( 'template-parts/section-header', null, array( 'section' => 'why_us', 'class' => 'section-header--left' ) );
  *
+ * Can also take 'post_id' to read the fields from another page, or 'values' (tag, heading, red, intro)
+ * to show values that were already read, such as one row of a flexible content field. With 'values',
+ * 'section' only names the heading's id.
+ *
  * @package triztek
  */
 
 $section = $args['section'];
 $class   = trim( 'section-header ' . ( $args['class'] ?? '' ) );
-$tag     = get_field( "{$section}_tag" );
-$heading = triztek_highlight( get_field( "{$section}_heading" ), $args['red'] ?? '' );
-$intro   = get_field( "{$section}_intro" );
+$post_id = $args['post_id'] ?? false;
+$values  = $args['values'] ?? array(
+	'tag'     => get_field( "{$section}_tag", $post_id ),
+	'heading' => get_field( "{$section}_heading", $post_id ),
+	'red'     => $args['red'] ?? '',
+	'intro'   => get_field( "{$section}_intro", $post_id ),
+);
+$tag     = $values['tag'] ?? '';
+$heading = triztek_highlight( $values['heading'] ?? '', $values['red'] ?? '' );
+$intro   = $values['intro'] ?? '';
 ?>
 <div class="<?php echo esc_attr( $class ); ?>">
 	<?php if ( $tag ) : ?>

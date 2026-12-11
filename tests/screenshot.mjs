@@ -3,7 +3,8 @@
  *
  * Usage: npm run shots [-- /services/ /about-us/]
  *   BASE_URL  Playground address (default http://127.0.0.1:9400)
- *   PAGES     Comma-separated paths, used when no paths are passed (default /services/)
+ *   PAGES     Comma-separated paths, used when no paths are passed (default: the three
+ *             Figma example pages and the Services listing page)
  *
  * Saves tests/screenshots/<page>-<width>.png and exits with an error if a page fails to
  * load, returns an HTTP error, prints a PHP error, or logs a JavaScript error.
@@ -16,7 +17,7 @@ import path from 'node:path';
 const BASE_URL = (process.env.BASE_URL || 'http://127.0.0.1:9400').replace(/\/$/, '');
 const pages = process.argv.slice(2).length
 	? process.argv.slice(2)
-	: (process.env.PAGES || '/services/').split(',').map((p) => p.trim()).filter(Boolean);
+	: (process.env.PAGES || '/services/crystal-reports/,/solutions/sap-business-one-cloud/,/industries/process-manufacturing/,/services/').split(',').map((p) => p.trim()).filter(Boolean);
 const widths = [
 	{ width: 375, height: 812 },
 	{ width: 768, height: 1024 },

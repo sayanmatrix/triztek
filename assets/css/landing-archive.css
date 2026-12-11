@@ -1,0 +1,20 @@
+/* Listing pages for Services, Solutions and Industries: a grid of cards (styled in industries.css) */
+
+.landing-archive__list {
+	display: grid;
+	gap: 1.5rem clamp(1rem, 2.6vw, var(--space-50));
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 640px) {
+	.landing-archive__list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 1024px) {
+	.landing-archive__list {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
